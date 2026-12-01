@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE QDOCINDEX>
+<INDEX url="" title="Messanger Reference Documentation" version="" project="Messanger">
+    <namespace name="" status="active" access="public" module="messanger">
+        <page name="index.html" href="index.html" status="active" location="index.qdoc" filepath="C:/Work/Programming/Examples/LastGoshMessanger/MessangerCopy/docs/index.qdoc" lineno="1" documented="true" subtype="page" title="Messanger" fulltitle="Messanger" subtitle="">
+            <contents name="fb0a2052" title="Архитектура проекта" level="1"/>
+            <contents name="81ab387c" title="Основные разделы" level="1"/>
+            <contents name="ui" title="UI" level="1"/>
+        </page>
+        <qmlclass name="RightColumn" href="qml-rightcolumn.html" status="active" access="public" location="RightColumn.qml" filepath="C:/Work/Programming/Examples/LastGoshMessanger/MessangerCopy/src/ui/RightColumn.qml" lineno="20" documented="true" title="RightColumn" fulltitle="RightColumn" subtitle=""/>
+    </namespace>
+</INDEX>
