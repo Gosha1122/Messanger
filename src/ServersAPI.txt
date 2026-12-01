@@ -1,0 +1,174 @@
+Регистрация
+запрос:
+    {
+    "action": "registrationSignUp",
+    "mail": "dsds@dsds.com",
+    "pasword": "123456"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "registrationSignUp",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "action": "registrationSignUp",
+    "errors": "",
+    "sid":"12121213432"
+    }
+
+Вход
+запрос:
+    {
+    "action": "registrationSignIp",
+    "mail": "dsds@dsds.com",
+    "pasword": "123456"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "registrationSignIp",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "action": "registrationSignIp",
+    "errors": "",
+    "sid":"12121213432"
+    }
+
+Получить список чатов
+запрос:
+    {
+    "actions": "getChatList"
+    "sid": "12121213432"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "getChatList",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "actions": "getChatList",
+    "errors": "",
+    "chatList": [{"id": "123",
+                  "name": "Gosha",
+                  "lastMessage": "Hello",
+                  "isOnline": true,
+                  "lastTime": "2121",
+                  "image": "./image_file.png"}]
+    }
+
+Обновить список чатов
+запрос:
+    {
+    "actions": "updateChatList"
+    "sid": "12121213432"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "updateChatList",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "action": "updateChatList",
+    "errors": "",
+    "chatList": [{"id": "123",
+                  "name": "Gosha",
+                  "lastMessage": "Hello",
+                  "isOnline": true,
+                  "lastTime": "2121",
+                  "image": "./image_file.png"}]
+    }
+
+Найти пользователя
+запрос:
+    {
+    "action": "searchUser"
+    "sid": "12121213432"
+    "text": "asa"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "searchUser",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "action": "searchUser",
+    "errors": "",
+    "searchList": [{"id": "123",
+                    "name": "Gosha",
+                    "isOnline": true,
+                    "lastTime": "2121",
+                    "image": "./image_file.png"}]
+    }
+
+Добавить новый чат
+запрос:
+    {
+    "action": "addNewChat",
+    "sid": "12121213432"
+    "userId": "234"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "addNewChat",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "action": "addNewChat"
+    "errors": ""
+    "chatId": "232321"
+    }
+
+Получить содержимое чата
+запрос:
+    {
+    "action": "getChat"
+    "sid": "12121213432"
+    "chatId": "232321"
+    }
+ответ:
+    Если ошибка
+    {
+    "action": "getChat",
+    "errors": "Ошибка"
+    }
+    Если нет ошибок
+    {
+    "action": "getChat"
+    "errors": ""
+    "messages": [{"id": "121212121221",
+                  "type": "text",
+                  "emote": [{
+                            "userId": "1234",
+                            "emotes": ["1", "2"]
+                            }]
+                  "text": "Hello",
+                  "date": "212121",
+                  "isWriteMe": true,
+                  "isReading": true,
+                  "sourceId": "3423223"},
+                 {"id": "121212121231",
+                  "type": "image",
+                  "emote": [{
+                            "userId": "1234",
+                            "emotes": ["1", "2"]
+                            }]
+                  "text": "./pic.png",
+                  "date": "212121",
+                  "isWriteMe": true,
+                  "isReading": true,
+                  "sourceId": "3423223"}]
+    }
+
+

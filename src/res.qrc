@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/icons/added_icon.png</file>
+        <file>resources/icons/send_icon.png</file>
+        <file>resources/icons/settings_icon.png</file>
+        <file>resources/icons/smile_icon.png</file>
+        <file>resources/icons/smile_icon_1.png</file>
+        <file>resources/icons/smile_icon_2.png</file>
+        <file>resources/icons/smile_icon_3.png</file>
+        <file>resources/fonts/JosefinSans-Italic-VariableFont_wght.ttf</file>
+        <file>resources/fonts/JosefinSans-VariableFont_wght.ttf</file>
+        <file>resources/fonts/Jost-Italic-VariableFont_wght.ttf</file>
+        <file>resources/fonts/Jost-VariableFont_wght.ttf</file>
+        <file>resources/fonts/MontserratAlternates-Bold.ttf</file>
+        <file>resources/fonts/MontserratAlternates-BoldItalic.ttf</file>
+        <file>resources/fonts/MontserratAlternates-Italic.ttf</file>
+        <file>resources/fonts/MontserratAlternates-Light.ttf</file>
+        <file>resources/fonts/MontserratAlternates-LightItalic.ttf</file>
+        <file>resources/fonts/MontserratAlternates-Regular.ttf</file>
+        <file>resources/icons/smile.jpg</file>
+        <file>resources/icons/ace_icon.png</file>
+    </qresource>
+</RCC>
