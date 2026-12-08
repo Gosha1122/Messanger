@@ -4,6 +4,7 @@
 #include <QQmlContext>
 #include "backend/simplemodel.h"
 #include "backend/networkmanager.h"
+#include "filehelper.h"
 #include <QJsonObject>
 #include <QFontDatabase>
 
@@ -15,6 +16,7 @@ int main(int argc, char *argv[])
 
     SimpleModel chatModel;
     NetworkManager networkManager;
+    FileHelper helper;
 
 
     QObject::connect(&networkManager, &NetworkManager::chatsLoaded,
@@ -31,6 +33,7 @@ int main(int argc, char *argv[])
     QQmlApplicationEngine engine;
 
     engine.rootContext()->setContextProperty("myChatModel", &chatModel);
+    engine.rootContext()->setContextProperty("fileHelper", &helper);
 
     QJsonObject json;
     json["action"] = "get_chat_list";

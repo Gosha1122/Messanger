@@ -32,6 +32,8 @@ qt_add_qml_module(appMessanger
         ui/RegisterForm.qml
     RESOURCES
         res.qrc
+        QML_FILES
+        SOURCES filehelper.h
 )
 
 
